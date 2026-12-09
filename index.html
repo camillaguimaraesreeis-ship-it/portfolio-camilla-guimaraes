@@ -169,10 +169,12 @@ a{color:inherit}
 </style>
 <section class="band ia" id="ia"><div class="wrap">
   <div>
-    <h2>Hard user de IA</h2>
-    <p class="lead">Uso inteligência artificial em todas as etapas da criação de conteúdo. Assim entrego mais vídeos, com mais variações e no prazo, e deixo meu tempo para o que pede olhar humano: ideia, direção e acabamento.</p>
+    <h2>Hard user de IA, com base técnica sólida</h2>
+    <p class="lead">A IA é meu diferencial: uso em todas as etapas para entregar mais vídeos, mais variações e no prazo. Mas a base é técnica e não depende dela. Edito em softwares profissionais como Premiere, Photoshop e Illustrator, com domínio de corte, cor, áudio, motion e tipografia, e trabalho com design desde 2013.</p>
   </div>
   <ul>
+    <li><b>Edição profissional</b><span>Premiere, Photoshop, Illustrator e CapCut: corte, ritmo, cor, áudio e motion feitos à mão.</span></li>
+    <li><b>Direção de arte</b><span>Composição, tipografia e identidade visual com olhar de designer, não de template.</span></li>
     <li><b>Roteiro e ideias</b><span>Pautas, ganchos, roteiros e variações de abertura para cada público.</span></li>
     <li><b>Vídeo gerado com IA</b><span>Personagens, cenas e animações criadas do zero, com consistência entre episódios.</span></li>
     <li><b>Edição mais rápida</b><span>Legendas, cortes, limpeza de áudio e versões em vários formatos com apoio de IA.</span></li>
@@ -245,7 +247,7 @@ const tabs=document.getElementById('tabs'),list=document.getElementById('list');
 const ig=f=>'https://www.instagram.com/reel/'+f+'/';
 tabs.innerHTML='<button type="button" data-k="all" aria-pressed="true">Todos</button>'+S.map(s=>`<button type="button" data-k="${s.id}" aria-pressed="false">${s.name}</button>`).join('');
 list.innerHTML=S.map(s=>`<article class="style" data-k="${s.id}" id="${s.id}">
- <div><h3>${s.name}<i>.</i></h3><p><b>${s.tag}.</b> ${s.text}</p><ul class="tags">${s.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div>
+ <div><h3>${s.name}<i>.</i></h3><ul class="tags">${s.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div>
  <div class="reels">${s.v.map(v=>`<figure class="reel"><video src="${v.f}.mp4" poster="${v.f}.jpg" controls playsinline preload="none"></video><figcaption><b>${v.t}</b><span>${v.d}</span>${v.noig?'':` · <a href="${ig(v.f)}">ver no Instagram</a>`}</figcaption></figure>`).join('')}</div>
 </article>`).join('');
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
